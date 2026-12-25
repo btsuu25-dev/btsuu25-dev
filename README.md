@@ -15,11 +15,7 @@ I build backend workflows for AI-powered applications, focusing on retrieval-aug
 - **Frameworks & APIs:** Next.js, React, NestJS, Node.js, Express.js, FastAPI, RESTful APIs
 - **Databases & ORMs:** PostgreSQL, MySQL, Qdrant (Vector DB), Prisma ORM
 - **AI & Dev Tools:** DeepSeek, GitHub Copilot, Antigravity, Gemini API, RAG, Docker, Git, Postman
-
-### Featured Projects
-- **[Course Q&A AI Agent](https://github.com/btsuu25-dev/course-qa-agent)** ([Live UI](https://learnhub.id.vn)) — AI-powered course Q&A workspace with SSE token streaming, attendance automation, handover workflows, and analytics.
-- **[Sport Store Platform](https://github.com/hnaduc2005/sport-store-platform)** ([Live UI](https://t3sport-store.vercel.app)) — Full-stack sports e-commerce monorepo using NestJS, Prisma PostgreSQL pooling, Multer uploads, and Next.js dashboard.
-
+  
 ### Connect
 - **Portfolio:** [trongsuu.id.vn](https://trongsuu.id.vn)
 - **LinkedIn:** [linkedin.com/in/bui-trong-suu-41a756394](https://www.linkedin.com/in/bui-trong-suu-41a756394/)
