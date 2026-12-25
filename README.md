@@ -2,7 +2,7 @@
 
 **Software Developer · Backend & AI Integration**
 
-I'm a final-year Information Technology student at Ho Chi Minh City University of Transport (UTH, GPA 3.3/4.0), focused on building scalable backend APIs, relational data systems, full-stack web applications, and AI-integrated workflows.
+I'm a final-year Information Technology student at Ho Chi Minh City University of Transport , focused on building scalable backend APIs, relational data systems, full-stack web applications, and AI-integrated workflows.
 
 ### Backend & Full-Stack Engineering
 I design and build RESTful APIs, database schemas, and internal management tools using TypeScript, Python, Next.js, NestJS, FastAPI, and PostgreSQL (with Prisma ORM & Alembic migrations). I pair fast AI-assisted development with careful manual code review, debugging, and API testing.
